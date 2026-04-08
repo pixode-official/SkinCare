@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ivory: #FAF8F4;
+  --blush: #F0E6E0;
+  --rose: #D4A5A5;
+  --dusty: #C4968E;
+  --champagne: #EDE0D4;
+  --mink: #8B7B74;
+  --charcoal: #3A3535;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--ivory);
+  color: var(--charcoal);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection { background: #D4A5A5; color: #fff; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #FAF8F4; }
+::-webkit-scrollbar-thumb { background: #D4A5A5; border-radius: 3px; }
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-charcoal text-ivory px-7 py-3.5 text-xs tracking-widest uppercase font-sans font-medium transition-all duration-300 hover:bg-dusty hover:shadow-lg active:scale-95 rounded-none;
+  }
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-charcoal text-charcoal px-7 py-3.5 text-xs tracking-widest uppercase font-sans font-medium transition-all duration-300 hover:bg-charcoal hover:text-ivory rounded-none;
+  }
+  .section-label {
+    @apply text-xs tracking-[0.25em] uppercase text-dusty font-sans font-medium;
+  }
+  .display-heading {
+    @apply font-serif font-light text-charcoal leading-tight;
+  }
+}
